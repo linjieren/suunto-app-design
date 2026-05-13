@@ -1,0 +1,4 @@
+interface:
+  display_name: "Suunto App Design"
+  short_description: "Use Suunto visual rules for demo design work"
+  default_prompt: "Use $suunto-app-design to design or extend a Suunto-style demo while preserving the established system."
