@@ -21,8 +21,11 @@ Default mood:
 
 - Music reference node: `ZR6yPL27mnmwDv9tUiY7bS` / `5:139`
 - General design system page: `ugh2WWcFFj6VEdqpZxEUD1` / `7:3`
+- BES foundations file: `kEYjrNwfV1KpjTkkm55dQI`
 
 Use the general design system file first for future work. Fall back to the music reference when interaction details or component intent are unclear.
+
+Use `references/bes-foundations.md` for canonical BES token values before inventing any local color, spacing, radius, or icon-size override.
 
 ## Visual Principles
 
@@ -45,6 +48,8 @@ Use the general design system file first for future work. Fall back to the music
 - Prefer editing in place or near the current context.
 
 ## Token Defaults
+
+These defaults remain useful shorthand when working quickly, but the BES foundations file is now the source of truth for exact values and token names.
 
 ### Color
 
